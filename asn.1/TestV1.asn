@@ -1,0 +1,9 @@
+TestV1 DEFINITIONS AUTOMATIC TAGS ::=
+BEGIN
+
+  Test ::= SEQUENCE {
+    v1Field INTEGER,
+    ...
+  }
+
+END

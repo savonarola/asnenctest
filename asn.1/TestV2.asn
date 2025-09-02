@@ -1,0 +1,11 @@
+TestV2 DEFINITIONS AUTOMATIC TAGS ::=
+BEGIN
+
+  Test ::= SEQUENCE {
+    v1Field INTEGER,
+    v2Field1 INTEGER,
+    v2Field2 INTEGER,
+    ...
+  }
+
+END
